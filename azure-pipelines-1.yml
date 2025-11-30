@@ -14,5 +14,5 @@ variables:
   buildConfiguration: 'Release'
 
 steps:
-- script: dotnet build DemoProject2/DemoProject2.csproj --configuration Release $(buildConfiguration)
+- script: dotnet build DemoProject2/DemoProject2.csproj --configuration $(buildConfiguration)
   displayName: 'dotnet build $(buildConfiguration)'
