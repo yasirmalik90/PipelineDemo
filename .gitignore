@@ -7,4 +7,6 @@
 /Pipeline-Github/Pipeline-Github/Pipeline-Github.csproj
 /Pipeline-Github/Pipeline-Github/Pipeline-Github.csproj
 /Pipeline-Github/.vs/Pipeline-Github.slnx
-/.gitignore
+.vs/
+bin/
+obj/
